@@ -1,6 +1,6 @@
 # Turkan Alizada
 
-Data analyst in training, based in Azerbaijan. I turn real, messy data into answers a business can use.
+Data analyst based in Azerbaijan. I turn real, messy data into answers a business can use.
 
 **Tools:** Excel · SQL · Power BI · Python
 
